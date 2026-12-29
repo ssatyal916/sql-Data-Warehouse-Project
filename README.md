@@ -40,4 +40,4 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 
 ## 🌟 About Me
 
-Hi there! I'm ** Sidram**.
+Hi there! I'm **Sidram**.
